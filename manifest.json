@@ -1,0 +1,10 @@
+{
+  "name": "CRAPS Alice",
+  "short_name": "CRAPS",
+  "description": "Paranormal investigation-grade SLS system with banner header and purple-glow aesthetic.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#B388FF",
+  "orientation": "portrait"
+}

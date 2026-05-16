@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRAPS Alice</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <!-- Apple Touch Icon for iOS install -->
+  <link rel="apple-touch-icon" href="assets/banner.png">
+</head>
+<body>
+
+  <!-- HEADER BANNER -->
+  <header>
+    <img src="assets/banner.png" alt="CRAPS Alice Banner" class="banner">
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+    <!-- Current word display -->
+    <div id="current-word">...</div>
+    <div id="previous-word"></div>
+
+    <!-- Scan indicator -->
+    <div id="scan-indicator">Scanning...</div>
+
+    <!-- History log -->
+    <div id="history-container">
+      <h2>History</h2>
+      <ul id="history-list"></ul>
+    </div>
+  </main>
+
+  <!-- FOOTER BUTTONS -->
+  <footer>
+    <button id="start-btn">Start</button>
+    <button id="stop-btn">Stop</button>
+    <button id="clear-btn">Clear</button>
+  </footer>
+
+  <!-- APP LOGIC -->
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js")
+          .then(() => console.log("Service Worker registered"))
+          .catch(err => console.error("Service Worker registration failed:", err));
+      }
+    });
+  </script>
+</body>
+</html>
